@@ -1,8 +1,8 @@
 # Streaming de video y detección de rostros con ESP32-CAM
 
 Proyecto de ingeniería 2026 · Tema 2  
-**Integrantes:** [Nombre 1], [Nombre 2], [Nombre 3]  
-**Curso / Universidad:** [Curso] · [Universidad]
+**Integrantes:** Edgar Nápoles Tardío, Ernesto Daniel Casanova Pino, Amel Amador Rodríguez  
+**Curso:** 2026-2027 · **Universidad:** Universidad Central “Marta Abreu” de Las Villas
 
 ## Descripción
 
@@ -11,6 +11,9 @@ La placa crea su propia red Wi-Fi (punto de acceso) y sirve una página web dond
 tiempo real. Desde esa página se pueden ajustar la cámara y activar la **detección de rostros**.
 No necesita router ni internet.
 
+## Video demostrativo
+
+[Enlace al video]
 
 ## Componentes
 
@@ -20,8 +23,8 @@ No necesita router ni internet.
 
 ## Conexiones
 
-![Montaje](hardware/diagrama_montaje.png)
-![Conexión FTDI](hardware/diagrama_conexion_FTDI.png)
+![Montaje](Hardware/diagrama_montaje.png)
+![Conexión FTDI](Hardware/diagrama_conexion_FTDI.png)
 **Con la base ESP32-CAM-MB:** se inserta la placa en la base y se conecta por USB. No requiere cables.
 
 **Con programador FTDI (jumper del FTDI en 5V):**
@@ -49,7 +52,7 @@ Después de subir el código se quita el puente GPIO0-GND y se pulsa RST.
 
 ## Cómo subir el código
 
-1. Abrir la carpeta `codigo/` con Arduino IDE.
+1. Abrir la carpeta `CameraWebServer/` con Arduino IDE.
 2. Compilar y subir.
 3. Si aparece el error `No serial data received`, entrar en modo de programación: mantener el
    botón **IO0** de la base, pulsar y soltar **RST**, y soltar IO0 cuando empiece a escribir.
@@ -87,8 +90,8 @@ El nombre de la red y la clave se cambian en el código, en las líneas de `WiFi
 
 ```
 ├── README.md
-├── codigo/          Código fuente de Arduino (comentado)
-├── hardware/        Diagrama de conexiones y fotos del montaje
+├── CameraWebServer/ Código fuente de Arduino (comentado)
+├── Hardware/        Diagramas de conexión y fotos del montaje
 └── docs/            Informe técnico y presentación
 ```
 
